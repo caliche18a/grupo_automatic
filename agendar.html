@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de Grupo Automatic - Outsourcing IT, Mesa de Ayuda, Desarrollo de Software, IA y más">
+    <meta name="keywords" content="servicios IT, outsourcing, desarrollo software, seguridad informática">
+    <meta property="og:title" content="Agendar llamada - Grupo Automatic">
+    <meta property="og:description" content="Soluciones tecnológicas completas para tu empresa">
+    <link rel="icon" type="image/png" href="public/favicon2.png">
+    <title>Agendar llamada | Grupo Automatic</title>
+    <link rel="stylesheet" href="css/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3H481FZYF9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-3H481FZYF9');
+</script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-logo">
+                    <span>
+                         <a href="index.html">
+                            <img src="public/LogoGrupoAutomatic.png" alt="Grupo Automatic" class="logo-img">
+                        </a>
+                    </span>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="navbar-menu" id="navbarMenu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                    <li class="dropdown">
+                        <a href="servicios.html" class="active">Nuestros Servicios</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#outsourcing">Outsourcing IT</a></li>
+                            <li><a href="#mesa-ayuda">Mesa de Ayuda</a></li>
+                            <li><a href="#servicios-administrados">Servicios Administrados</a></li>
+                            <li><a href="#desarrollo-software">Desarrollo de Software</a></li>
+                            <li><a href="servicios.html#inteligencia-artificial">Inteligencia Artificial</a></li>
+                            <li><a href="servicios.html#automatizacion-de-procesos">Automatización de Procesos</a></li>
+                            <li><a href="servicios.html#consultoria-tecnologica">Consultoría Tecnológica</a></li>
+                            <li><a href="servicios.html#seguridad-informatica">Seguridad Informática</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contacto.html">Contáctenos</a></li>
+                    <li><a href="contacto.html" class="btn-solicitar">Solicitar Cotización</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Agendar llamada</h1>
+            <p>Agendar una llamada para conversar</p>
+        </div>
+    </section>
+
+    <!-- Formulario para agendar llamada -->
+
+              <!-- Contact Form -->
+			<div class="contenedor-formulario-llamada">
+                <div class="contact-form-wrapper">
+                    <h2>Solicitud de llamada</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="empresa">Empresa *</label>
+                            <input type="text" id="empresa" name="empresa" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono *</label>
+                            <input type="tel" id="telefono" name="telefono" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="servicio">Servicio de Interés *</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">-- Selecciona un servicio --</option>
+                                <option value="Outsourcing IT">Outsourcing IT</option>
+                                <option value="Mesa de Ayuda">Mesa de Ayuda</option>
+                                <option value="Servicios Administrados">Servicios Administrados</option>
+                                <option value="Desarrollo de Software">Desarrollo de Software</option>
+                                <option value="Inteligencia Artificial">Inteligencia Artificial</option>
+                                <option value="Automatización de Procesos">Automatización de Procesos</option>
+                                <option value="Consultoría Tecnológica">Consultoría Tecnológica</option>
+                                <option value="Seguridad Informática">Seguridad Informática</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="politica" name="politica" required>
+                            <label for="politica">Acepto la política de privacidad</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud</button>
+
+                        <div id="formMessage" class="form-message" style="display: none;"></div>
+                    </form>
+                </div>
+             </div>
+
+
+
+	<!--Fin del formulario -->
+    
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Grupo Automatic</h4>
+                    <p>Soluciones tecnológicas para impulsar tu empresa</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contacto.html">Contáctenos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>📍 Medellín, Colombia</li>
+                        <li>📧 hola@grupoautomatic.com</li>
+                        <li>📱 +57 311 629 886 78</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank">LinkedIn</a>
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Grupo Automatic. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/573116298867" target="_blank" class="whatsapp-button">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
